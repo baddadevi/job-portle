@@ -1,0 +1,190 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+
+.hero-section{
+    min-height: 90vh;
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    padding: 50px 0;
+}
+
+/* Title */
+
+.hero-title{
+    font-size: 60px;
+    font-weight: bold;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+
+.hero-text{
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Search Box */
+
+.search-box{
+    max-width: 500px;
+}
+
+/* Image */
+
+.hero-image{
+    width: 80%;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Animation */
+
+@keyframes float{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+
+}
+/* Job Cards */
+
+.card{
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+/* Login Section */
+
+.login-section{
+    min-height: 100vh;
+    background: linear-gradient(to right, #dbeafe, #ffffff);
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+/* Dark Mode */
+
+.dark-mode{
+
+    background-color: #121212;
+    color: white;
+
+}
+
+.dark-mode .card{
+
+    background-color: #1e1e1e;
+    color: white;
+
+}
+
+.dark-mode .text-muted{
+
+    color: #cccccc !important;
+
+}
+
+.dark-mode .navbar{
+
+    background-color: black !important;
+
+}
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    /* Navbar */
+
+    .navbar-brand{
+
+        font-size: 24px !important;
+
+    }
+
+    /* Stats Cards */
+
+    .card{
+
+        margin-bottom: 20px;
+
+    }
+
+    /* Buttons */
+
+    .btn{
+
+        width: 100%;
+
+    }
+
+    /* Profile Image */
+
+    #profileImage{
+
+        width: 100px;
+
+    }
+
+    /* Dashboard Heading */
+
+    h1, h2, h3{
+
+        font-size: 24px;
+
+    }
+
+    /* Inputs */
+
+    .form-control{
+
+        font-size: 14px;
+
+    }
+
+}
+/* Dark Mode */
+
+.dark-mode{
+
+    background-color: #121212;
+    color: white;
+
+}
+
+.dark-mode .card{
+
+    background-color: #1e1e1e;
+    color: white;
+
+}
+
+.dark-mode .text-muted{
+
+    color: #cccccc !important;
+
+}
+
+.dark-mode .navbar{
+
+    background-color: black !important;
+
+}

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Job Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                Job Portal
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Jobs</a>
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                        href="/dashboard.html">
+
+                            Dashboard
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                        href="/login.html">
+
+                            Login
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                        href="/register.html">
+
+                            Register
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero-section d-flex align-items-center">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- Left Content -->
+
+                <div class="col-lg-6">
+
+                    <h1 class="hero-title">
+                        Find Your Dream Job Today
+                    </h1>
+
+                    <p class="hero-text">
+                        Search thousands of jobs and apply easily with one click.
+                    </p>
+
+                    <!-- Search Box -->
+
+                    <div class="search-box">
+
+                        <input type="text"
+                            class="form-control form-control-lg"
+                            id="searchInput"
+                            placeholder="Search jobs...">
+
+                        <button class="btn btn-primary btn-lg mt-3">
+                            Search Jobs
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Image -->
+
+                <div class="col-lg-6 text-center">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                         class="img-fluid hero-image"
+                         alt="job">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Featured Jobs Section -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <!-- Section Title -->
+
+        <h2 class="text-center mb-5 fw-bold">
+            Featured Jobs
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- Job Card 1 -->
+
+            <div class="col-md-4 jobCard">
+
+                <div class="card shadow border-0 h-100">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title searchTitle">
+                            Frontend Developer
+                        </h4>
+
+                        <p class="text-muted">
+                            Hyderabad
+                        </p>
+
+                        <p>
+                            Looking for HTML, CSS, JavaScript skills.
+                        </p>
+
+                        <h5 class="text-primary">
+                            ₹5 LPA
+                        </h5>
+
+                        <button class="btn btn-primary w-100">
+                            Apply Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Job Card 2 -->
+
+            <div class="col-md-4 jobCard">
+
+                <div class="card shadow border-0 h-100">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title searchTitle">
+                            Backend Developer
+                        </h4>
+
+                        <p class="text-muted">
+                            Bangalore
+                        </p>
+
+                        <p>
+                            Node.js and MongoDB experience required.
+                        </p>
+
+                        <h5 class="text-primary">
+                            ₹7 LPA
+                        </h5>
+
+                        <button class="btn btn-primary w-100">
+                            Apply Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Job Card 3 -->
+
+            <div class="col-md-4 jobCard">
+
+                <div class="card shadow border-0 h-100">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title searchTitle">
+                            UI/UX Designer
+                        </h4>
+
+                        <p class="text-muted">
+                            Chennai
+                        </p>
+
+                        <p>
+                            Creative designer with Figma knowledge.
+                        </p>
+
+                        <h5 class="text-primary">
+                            ₹4.5 LPA
+                        </h5>
+
+                        <button class="btn btn-primary w-100">
+                            Apply Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body> 
+
+</html>
